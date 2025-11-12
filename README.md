@@ -1,6 +1,6 @@
 # Hi, I'm Doyeon Kim
 
-I'm a medical student at **Seoul National University**.  
+I'm a medical student at Seoul National University (South Korea).  
 I love coding, statistics, and analog photography.  
 I mainly use **Node.js**, **Python**, and **R**, and enjoy building creative and experimental projects.
 
